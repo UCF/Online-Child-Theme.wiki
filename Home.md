@@ -10,7 +10,7 @@ Welcome to the {{My Project}} wiki! This documentation is intended for anyone ad
 
 ## About this theme
 
-[[https://github.com/UCF/{{My-Project}}/raw/master/screenshot.png]]
+[[https://github.com/UCF/Online-Child-Theme/raw/master/screenshot.png]]
 
 The {{My Project}} is a WordPress theme developed by UCF Web Communications, intended for {{Who/What? Brief, 1-2 lines}}.
 
