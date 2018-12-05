@@ -7,21 +7,38 @@
 
 ## Installation requirements
 
-This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+.
 
 While this theme should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
+
+### Parent Theme
+The [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/) *must* be installed for this child theme to function properly.
 
 ### Required Plugins
 These plugins *must* be activated for the theme to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
+- [Advanced Custom Fields: Gravityforms Add-on](https://wordpress.org/plugins/acf-gravityforms-add-on/)
+- [Advanced Custom Fields: Read only](https://github.com/quantity-digital/acf-read-only)
+- [Advanced Custom Fields: Nav Menu Field](https://wordpress.org/plugins/advanced-custom-fields-nav-menu-field/)
+- [Athena Gravity Forms](https://github.com/UCF/Athena-GravityForms-Plugin)
+- [GravityForms](https://www.gravityforms.com/)
+- [Online Utilities](https://github.com/UCF/Online-Utilities)
+- [UCF College Custom Taxonomy](https://github.com/UCF/UCF-Colleges-Tax-Plugin)
+- [UCF Degree Custom Post Type](https://github.com/UCF/UCF-Degree-CPT-Plugin)
+- [UCF Degree Search Plugin](https://github.com/UCF/UCF-Degree-Search-Plugin)
+- [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
+- [UCF Section](https://github.com/UCF/UCF-Section-Plugin)
 
 ### Supported Plugins
 The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- [UCF News Plugin](https://github.com/UCF/UCF-News-Plugin)
+- [UCF People Custom Post Type](https://github.com/UCF/UCF-People-CPT)
+- [UCF Social Plugin](https://github.com/UCF/UCF-Social-Plugin)
+- [UCF Tuition and Fees Plugin](https://github.com/UCF/UCF-Tuition-Fees-Plugin)
 
 -----
 
@@ -37,7 +54,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via standard (manual) installation**
 
-      Download the theme .zip file here: [https://github.com/UCF/{{My-Project}}/archive/master.zip](https://github.com/UCF/{{My-Project}}/archive/master.zip)
+      Download the theme .zip file here: [https://github.com/UCF/Online-Child-Theme/archive/master.zip](https://github.com/UCF/Online-Child-Theme/archive/master.zip)
 
       This theme can be installed via traditional installation methods if desired.  After downloading the latest theme .zip file onto your computer, [follow the steps on this page](https://codex.wordpress.org/Using_Themes#Adding_New_Themes).
 
@@ -45,7 +62,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via [WP-CLI](http://wp-cli.org/)**
 
-      `$ wp theme install https://github.com/UCF/{{My-Project}}/archive/master.zip`
+      `$ wp theme install https://github.com/UCF/Online-Child-Theme/archive/master.zip`
 
       See the [WP-CLI docs](https://developer.wordpress.org/cli/commands/theme/install/) for more information.
 2. Activate the theme: from your site's admin, navigate to Appearance > Themes, hover over the theme's thumbnail, and click the "Activate" button that appears.
@@ -61,9 +78,8 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
-* {{IF ACF IS REQUIRED:}} [Download this theme's ACF config file](https://github.com/UCF/{{My-Project}}/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
-* {{IF A STATIC FRONT PAGE IS REQUIRED/EXPECTED:}} Create and set a static front page under Settings > Reading.
-* {{Include instructions on assigning header/footer menus here, as needed}}
-* {{IF THEME UTILIZES PREMIUM WEBFONTS:}}If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
-
-{{Add any additional bullet points as necessary}}
+* [Download this theme's ACF config file](https://github.com/UCF/Online-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.  **Do not import the UCF WordPress Theme's ACF config**.
+* Create and set a static front page under Settings > Reading.
+* If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
+* Assign content to the site footer using widgets, under Appearance > Widgets.
+* Configure other site-specific settings from the Theme Customizer.  Some options, like a site subfooter and default header form option, will require you to start adding content and set up Gravity Forms before updating.

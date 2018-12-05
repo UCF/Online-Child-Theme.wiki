@@ -1,5 +1,3 @@
-{{Modify this list as necessary for your wiki!}}
-
 # Overview
 
 [[Home]]
@@ -10,7 +8,9 @@
 
 [[Templates]]
 
+TODO anything else?
+
 
 # For Developers
 
-[[Actions and Filters]]
+TODO ?
