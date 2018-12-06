@@ -4,7 +4,6 @@ In addition to having access to [Athena Framework styles](https://ucf.github.io/
 
 - [Gold bullet lists](#Gold-bullet-lists)
 - [Extended background color options](#Extended-background-color-options)
-- [Quotation blockquotes](#Quotation-blockquotes)
 
 -----
 
@@ -35,25 +34,3 @@ The outer `ul` element for the list.
 
 The Online Child theme includes the following background color classes not included in the Athena Framework:
 - `.bg-inverse-t-4` (brand-inverse color, 66% opacity)
-
------
-
-## Quotation blockquotes
-
-![](img/blockquote-quotation.png)
-
-This theme includes overrides for Athena's [stylized quotation blockquote classes](https://ucf.github.io/Athena-Framework/content/typography/#stylized-quotation-blockquotes) to match the desired look+feel for the site.
-
-### Classes
-
-#### `.blockquote-quotation`
-Class for the `<blockquote>` element.
-
-### Usage
-
-```html
-<blockquote class="blockquote blockquote-quotation font-serif">
-  <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
-  <footer class="blockquote-footer text-uppercase">Someone famous in <cite title="Source Title">Source Title</cite></footer>
-</blockquote>
-```
