@@ -2,7 +2,16 @@ The Online Child Theme makes the following modifications to existing components 
 
 ## Navigation
 
+- [Customizer options](#Customizer-options)
 - [Quotation blockquotes](#Quotation-blockquotes)
+- [Display headings](#Display-headings)
+- [Page titles and subtitles](#Page-titles-and-subtitles)
+- [Header image sizes](#Registered-header-image-sizes)
+
+-----
+
+## Customizer options
+TODO
 
 -----
 
@@ -25,3 +34,18 @@ Class for the `<blockquote>` element.
   <footer class="blockquote-footer text-uppercase">Someone famous in <cite title="Source Title">Source Title</cite></footer>
 </blockquote>
 ```
+
+-----
+
+## Display headings
+TODO .display-4 font size adjustment at -lg
+
+-----
+
+## Page titles and subtitles
+TODO
+
+-----
+
+## Header image sizes
+TODO
