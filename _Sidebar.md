@@ -6,11 +6,6 @@
 
 [[Plugin Extensions and Overrides]]
 
+[[Components and Utilities]]
+
 [[Templates]]
-
-TODO anything else?
-
-
-# For Developers
-
-TODO ?
