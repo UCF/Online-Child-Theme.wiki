@@ -81,5 +81,6 @@ After [installing this theme](#installation-instructions), you should perform th
 * [Download this theme's ACF config file](https://github.com/UCF/Online-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.  **Do not import the UCF WordPress Theme's ACF config**.
 * Create and set a static front page under Settings > Reading.
 * If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
+* Under Appearance > Menus, create and assign new menus to the "Header Menu" and "Footer Menu" display locations.
 * Assign content to the site footer using widgets, under Appearance > Widgets.
 * Configure other site-specific settings from the Theme Customizer.  Some options, like a site subfooter and default header form option, will require you to start adding content and set up Gravity Forms before updating.

@@ -1,4 +1,4 @@
-This theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
+In addition to the templates provided by the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/), this theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
 
 ## Navigation
 - [Single Degree](#Single-Degree)
@@ -28,7 +28,7 @@ The Tuition and Fees plugin must be activated with fee data imported for the in-
 
 Custom template for displaying invididual person profiles.  Depends on the UCF People Custom Post Type plugin being installed.
 
-If a single person is assigned a related standard vertical, the vertical's subnav menu will appear at the top of the page, as shown in these screenshots.
+If a single person is assigned a related vertical, the vertical's subnav menu will appear at the top of the page, as shown in these screenshots.
 
 Not shown in these screenshots: email, phone, and office location information can be defined for individual people and will be displayed in the left-hand column below the person's name.
 
@@ -39,9 +39,9 @@ Not shown in these screenshots: email, phone, and office location information ca
 
 ![Form Redirect Confirmation Page template examples on desktop and mobile screens](img/template-form-confirmation.jpg)
 
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
+Template that is intended for use on pages that are redirected to when a user submits a form requesting information for a specific program.
 
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+Not shown in these screenshots: if a catalog document URL is set for the degree that was selected in the form filled out by the user, a stylized jumbotron including a download link to the document will be shown immediately above the page content.  The submitted form must pass a GET param `label` with a value of the degree's title for this jumbotron to appear.
 
 -----
 
@@ -50,9 +50,7 @@ Not shown in these screenshots: email, phone, and office location information ca
 
 ![Simple Vertical examples on desktop and mobile screens](img/template-vertical-simple.jpg)
 
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
-
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+Simple verticals, like standard verticals, are intended to display a top-level collection of degrees, filterable by college, program type, area of interest, and/or tag.  Unlike standard verticals, related child posts/people cannot be assigned, and simple verticals do not have their own subnav menus.
 
 -----
 
@@ -61,9 +59,11 @@ Not shown in these screenshots: email, phone, and office location information ca
 
 ![Standard Vertical examples on desktop and mobile screens](img/template-vertical-standard.jpg)
 
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
+Standard verticals, like simple verticals, are intended to display a top-level collection of degrees, filterable by college, program type, area of interest, and/or tag.
 
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+Standard verticals, however, are set up to allow subpages and related blog posts or people to be established, with custom URL rewrites for posts and people to prefix the vertical's URL before the slugs of the related content.  For instance, a single person named "John Doe" whose assigned related vertical is "Healthcare" would have a URL path that looks like: `/online/healthcare/person/john-doe/`; a single blog post named "My Article" under the related vertical "Healthcare" would have the path `/online/healthcare/news/my-article/`.
+
+Additionally, standard verticals may display a custom subnavigation menu, which appears immediately below the site navigation on the vertical itself, as well as any related blog posts/people, and child pages using the Standard Vertical Child Page template.
 
 -----
 
@@ -72,6 +72,6 @@ Not shown in these screenshots: email, phone, and office location information ca
 
 ![Standard Vertical Child template examples on desktop and mobile screens](img/template-vertical-child.jpg)
 
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
+The vertical child template is intended for subpages of a page using the "standard vertical" template.  The template itself serves no real technical purpose beyond being able to toggle custom fields for vertical children when selected.
 
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+The vertical child page template inherits the UCF WordPress Theme's `singular.php` template directly--it will behave like a standard page, except that a related vertical's subnavigation menu will be displayed at the top of the page if one is set.
