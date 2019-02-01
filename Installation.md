@@ -19,7 +19,6 @@ These plugins *must* be activated for the theme to function properly.
 
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
 - [Advanced Custom Fields: Gravityforms Add-on](https://wordpress.org/plugins/acf-gravityforms-add-on/)
-- [Advanced Custom Fields: Read only](https://github.com/quantity-digital/acf-read-only)
 - [Advanced Custom Fields: Nav Menu Field](https://wordpress.org/plugins/advanced-custom-fields-nav-menu-field/)
 - [Athena Gravity Forms](https://github.com/UCF/Athena-GravityForms-Plugin)
 - [GravityForms](https://www.gravityforms.com/)
