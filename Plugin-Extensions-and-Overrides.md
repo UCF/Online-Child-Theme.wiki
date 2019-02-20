@@ -3,13 +3,14 @@ The Online Child Theme provides built-in compatibility for the plugins listed be
 Note that **this is not a comprehensive list of all plugin overrides** on the UCF Online site; additional plugin overrides are included in the Online Utilities plugin, and are [documented here](https://github.com/UCF/Online-Utilities/wiki/Plugin-Extensions-and-Overrides).
 
 ## Navigation
-- [Advanced Custom Fields PRO](#Advanced-Custom-Fields-PRO)
-- [UCF Degree Custom Post Type](#UCF-Degree-Custom-Post-Type)
-- [UCF Degree Search Plugin](#UCF-Degree-Search-Plugin)
-- [UCF News](#UCF-News)
-- [UCF Post List Shortcode](#UCF-Post-List-Shortcode)
-- [UCF Social Plugin](#UCF-Social-Plugin)
-- [UCF Tuition and Fees Plugin](#UCF-Tuition-and-Fees-Plugin)
+- [Navigation](#navigation)
+- [Advanced Custom Fields PRO](#advanced-custom-fields-pro)
+- [UCF Degree Custom Post Type](#ucf-degree-custom-post-type)
+- [UCF Degree Search Plugin](#ucf-degree-search-plugin)
+- [UCF News](#ucf-news)
+- [UCF Post List Shortcode](#ucf-post-list-shortcode)
+- [UCF Social Plugin](#ucf-social-plugin)
+- [UCF Tuition and Fees Plugin](#ucf-tuition-and-fees-plugin)
 
 -----
 
@@ -62,6 +63,15 @@ Note that **this is not a comprehensive list of all plugin overrides** on the UC
   ![](img/ucf-post-list-layout-thumbnail.jpg)
 
   This layout pulls thumbnail images using the new `post-list-thumbnail-img` image size.
+- Added a new `select` layout that inputs post items into a select element in a form. Upon the selection of a post item, the form's action URL is dynamically updated with the post's permalink. When submitting the form, the user is taken to the post selected. There are four custom shortcode attributes that are enabled for this layout:
+    - `select_layout__label_text`: The text inside of the `<label>` element. Defaults to "Select an Option"
+    - `select_layout__label_classes`: The classes applied to the `<label>` element. No classes are applied by default.
+    - `select_layout__option_text`: The text inside of the default `<option>` element. Defaults to "Select an Option"
+    - `select_layout__button_text`: The text inside of the form's `<button>` element. Defaults to "Go"
+    ![](img/select-layout.jpg)
+- Added a new `link` layout that displays items as `<a>` elements in rows/columns. There is one custom shortcode attribute enabled for this layout:
+    - `link_layout__link_classes`: The classes applied to the `<a>` element. Defaults to "mb-3 mb-lg-4"
+    ![](img/link-layout.jpg)
 - Typeahead scripts are disabled in favor of enqueuing Handlebars and typeahead scripts at the theme level, shared between this plugin and the UCF Degree Search Plugin
 - Searchable values for each person in a search-enabled `people` post list search have been modified (via the `ucf_post_list_search_localdata` hook).
 
