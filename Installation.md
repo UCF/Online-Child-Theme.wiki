@@ -25,8 +25,8 @@ These plugins *must* be activated for the theme to function properly.
 - [Online Utilities](https://github.com/UCF/Online-Utilities)
 - [UCF College Custom Taxonomy](https://github.com/UCF/UCF-Colleges-Tax-Plugin)
 - [UCF Degree Custom Post Type](https://github.com/UCF/UCF-Degree-CPT-Plugin)
-- [UCF Degree Search Plugin](https://github.com/UCF/UCF-Degree-Search-Plugin)
-- [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode)
+- [UCF Degree Search Plugin](https://github.com/UCF/UCF-Degree-Search-Plugin) v0.7.7+
+- [UCF Post List Shortcode](https://github.com/UCF/UCF-Post-List-Shortcode) v2.0.7+
 - [UCF Section](https://github.com/UCF/UCF-Section-Plugin)
 
 ### Supported Plugins
